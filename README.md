@@ -1,1 +1,1 @@
-# innowise-de-lab-aug-2025_-krivickiy_daniil
+Hello Innowise, I’m Daniil Krivickiy.
